@@ -1,0 +1,36 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        x:Class="RPSSL.MainWindow"
+        Title="RPSSL"
+        Width="300"
+        Height="260">
+
+    <StackPanel Margin="10">
+        <TextBlock Text="RPSSL" FontSize="26" HorizontalAlignment="Center" />
+
+        <StackPanel Orientation="Horizontal" HorizontalAlignment="Center">
+            <TextBlock Text="Human: " />
+            <TextBlock Name="HumanScoreTextBlock" />
+        </StackPanel>
+
+        <StackPanel Orientation="Horizontal" HorizontalAlignment="Center">
+            <TextBlock Text="Agent: " />
+            <TextBlock Name="AgentScoreTextBlock" />
+        </StackPanel>
+
+        <TextBlock Text="Choose a shape:" HorizontalAlignment="Center" Margin="0 10 0 5"/>
+
+        <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" Spacing="5">
+            <Button Name="RockButton" Click="ShapeButton_OnClick">🪨</Button>
+            <Button Name="ScissorsButton" Click="ShapeButton_OnClick">✂</Button>
+            <Button Name="PaperButton" Click="ShapeButton_OnClick">🗒️</Button>
+            <Button Name="SpockButton" Click="ShapeButton_OnClick">🖖</Button>
+            <Button Name="LizardButton" Click="ShapeButton_OnClick">🦎</Button>
+        </StackPanel>
+
+        <TextBlock Name="WinnerAnnounceTextBlock"
+                   FontSize="20"
+                   HorizontalAlignment="Center"
+                   Margin="10" />
+    </StackPanel>
+</Window>
